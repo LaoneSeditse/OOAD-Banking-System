@@ -23,7 +23,6 @@ public class SavingsAccount extends Account {
         return account;
     }
 
-    /** Rebuilds an existing account from stored data. */
     public static SavingsAccount restore(String accountNumber, Customer customer, String branch,
                                          double balance, AccountStatus status) {
         return new SavingsAccount(accountNumber, customer, branch, balance, status);

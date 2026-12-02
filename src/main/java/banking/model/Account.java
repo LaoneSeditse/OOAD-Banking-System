@@ -151,7 +151,6 @@ public abstract class Account {
         }
     }
 
-    /** Used by the DAO to rebuild history from the database (does not change the balance). */
     public void attachTransaction(Transaction transaction) {
         transactions.add(transaction);
     }

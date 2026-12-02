@@ -51,7 +51,6 @@ public abstract class Customer {
 
     public abstract String getDisplayName();
 
-    /** Called only by Account's constructor. */
     void addAccount(Account account) {
         accounts.add(account);
     }

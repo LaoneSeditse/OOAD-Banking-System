@@ -95,7 +95,6 @@ class OpenAccountDialog {
         dialog.setOnShown(e -> refreshForm.run());
     }
 
-    /** Returns true when an account was created. */
     boolean showAndWait() {
         dialog.showAndWait();
         return accountOpened;
